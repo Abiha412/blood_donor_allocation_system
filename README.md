@@ -13,5 +13,5 @@ A terminal-based Emergency Blood Donor Allocation System developed in Python to 
 1. Clone or download this repository.
 2. Run the script in your terminal:
    ```bash
-   python Blood_donor_system.py
+   python Blood_donor.py
    ```
